@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Stackblitz User ID",
+  "version": "1.0",
+  "permissions": [
+    "scripting",
+    "clipboardWrite",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://stackblitz.com/admin/users/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
